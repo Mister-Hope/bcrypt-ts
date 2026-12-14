@@ -17,9 +17,11 @@ describe(hash, () => {
     expect(hash3).not.toStrictEqual(hash4);
 
     const hash5 = await hash("hello", 4);
+
     expect(hash5).toContain("$04$");
 
     const hash6 = await hash("hello", "$2$10$abcdefghijklmnopqrstuv");
+
     expect(hash6).toContain("$2$10$");
   });
 
@@ -101,9 +103,11 @@ describe(hashSync, () => {
     expect(hash3).not.toStrictEqual(hash4);
 
     const hash5 = hashSync("hello", 4);
+
     expect(hash5).toContain("$04$");
 
     const hash6 = hashSync("hello", "$2$10$abcdefghijklmnopqrstuv");
+
     expect(hash6).toContain("$2$10$");
   });
 

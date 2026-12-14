@@ -68,9 +68,9 @@
     "nano-staged": "1.0.2",
     "oxc-config-hope": "0.3.15",
     "oxfmt": "0.82.0",
-    "oxlint": "1.95.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "tsdown": "0.23.10",
     "typescript": "7.0.2",
     "unrun": "0.3.1",
@@ -83,7 +83,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.21.0",
+      "version": "12.29.0",
       "onFail": "download"
     },
     "runtime": {

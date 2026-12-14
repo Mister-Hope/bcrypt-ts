@@ -159,10 +159,10 @@ const key = (keyBytes: number[], P: Int32Array<ArrayBuffer>, S: Int32Array<Array
 /**
  * Expensive key schedule Blowfish.
  *
- * @param dataBytes Data bytes
- * @param keyBytes Key bytes
- * @param P P-array
- * @param S S-boxes
+ * @param dataBytes - Data bytes
+ * @param keyBytes - Key bytes
+ * @param P - P-array
+ * @param S - S-boxes
  */
 const expensiveKeyScheduleBlowFish = (
   dataBytes: number[],
@@ -215,11 +215,11 @@ const expensiveKeyScheduleBlowFish = (
 /**
  * Internally crypts a string.
  *
- * @param bytes Bytes to crypt
- * @param salt Salt bytes to use
- * @param rounds Number of rounds
- * @param progressCallback Callback called with the current progress
- * @param sync Whether to run synchronously
+ * @param bytes - Bytes to crypt
+ * @param salt - Salt bytes to use
+ * @param rounds - Number of rounds
+ * @param progressCallback - Callback called with the current progress
+ * @param sync - Whether to run synchronously
  * @returns Crypted bytes
  */
 // oxlint-disable-next-line max-params

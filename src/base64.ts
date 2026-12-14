@@ -5,8 +5,8 @@ import { BASE64_CODE, BASE64_INDEX } from "./constant.js";
  * Encodes a byte array to base64 with up to length bytes of input, using the custom bcrypt
  * alphabet.
  *
- * @param byteArray Byte array
- * @param length Maximum input length
+ * @param byteArray - Byte array
+ * @param length - Maximum input length
  * @returns Encoded string
  */
 export const encodeBase64 = (byteArray: number[] | Buffer, length: number): string => {
@@ -43,8 +43,8 @@ export const encodeBase64 = (byteArray: number[] | Buffer, length: number): stri
 /**
  * Decodes a base64 encoded string to up to len bytes of output, using the custom bcrypt alphabet.
  *
- * @param contentString String to decode
- * @param length Maximum output length
+ * @param contentString - String to decode
+ * @param length - Maximum output length
  * @returns Decoded bytes
  */
 // oxlint-disable-next-line max-statements

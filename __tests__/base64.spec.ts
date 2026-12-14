@@ -44,14 +44,17 @@ describe(decodeBase64, () => {
   it("should handle characters with code >= BASE64_INDEX.length", () => {
     // \u0080 has code 128, which is >= BASE64_INDEX.length (128)
     const result1 = decodeBase64("\u0080\u0080\u0080\u0080", 5);
+
     expect(result1).toHaveLength(0);
 
     const result2 = decodeBase64("..\u0080\u0080", 5);
+
     expect(result2).toHaveLength(1);
 
     // \u0080 at the 4th char of the group is also invalid: decoding must stop,
     // leaving only the first 2 bytes (currently a corrupted 0xffff byte is emitted)
     const result3 = decodeBase64("...\u0080", 5);
+
     expect(result3).toStrictEqual([0, 0]);
   });
 
