@@ -9,7 +9,9 @@ describe(nextTick, () => {
 
       nextTick(() => {
         executed = true;
+
         expect(executed).toBe(true);
+
         resolve();
       });
 

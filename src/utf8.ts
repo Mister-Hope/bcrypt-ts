@@ -2,7 +2,7 @@
 /**
  * Calculates the byte length of a string encoded as UTF8.
  *
- * @param content String to measure
+ * @param content - String to measure
  * @returns Byte length
  */
 export const getUTF8ByteLength = (content: string): number => {
@@ -32,7 +32,7 @@ export const getUTF8ByteLength = (content: string): number => {
 /**
  * Converts a string to an array of UTF8 bytes.
  *
- * @param content String to convert
+ * @param content - String to convert
  * @returns Byte array
  */
 export const convertToUTF8Bytes = (content: string): number[] => {

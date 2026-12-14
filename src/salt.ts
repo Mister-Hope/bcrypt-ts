@@ -8,7 +8,7 @@ import { getIllegalArgumentsTypeError } from "./utils.js";
 /**
  * Synchronously generates a salt.
  *
- * @param rounds Number of rounds to use, defaults to 10 if omitted
+ * @param rounds - Number of rounds to use, defaults to 10 if omitted
  * @returns Resulting salt
  * @throws {Error} If a random fallback is required but not set
  */
@@ -26,7 +26,7 @@ export const genSaltSync = (rounds = GENERATE_SALT_DEFAULT_LOG2_ROUNDS): string 
 /**
  * Asynchronously generates a salt.
  *
- * @param rounds Number of rounds to use, defaults to 10 if omitted
+ * @param rounds - Number of rounds to use, defaults to 10 if omitted
  * @returns Promise resolving to the resulting salt
  */
 export const genSalt = (rounds = GENERATE_SALT_DEFAULT_LOG2_ROUNDS): Promise<string> =>

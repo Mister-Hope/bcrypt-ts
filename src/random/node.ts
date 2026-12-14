@@ -1,7 +1,7 @@
 /**
  * Generates cryptographically secure random bytes.
  *
- * @param length Bytes length
+ * @param length - Bytes length
  * @returns Random bytes
  * @throws {Error} If no random implementation is available
  */

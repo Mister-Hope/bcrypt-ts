@@ -8,10 +8,10 @@ import { convertToUTF8Bytes } from "./utf8.js";
 /**
  * Internally hashes a string.
  *
- * @param content String to hash
- * @param salt Salt to use
- * @param progressCallback Callback called with the current progress
- * @param sync Whether to run synchronously
+ * @param content - String to hash
+ * @param salt - Salt to use
+ * @param progressCallback - Callback called with the current progress
+ * @param sync - Whether to run synchronously
  * @returns Resulting hash
  */
 // oxlint-disable-next-line complexity, max-statements
@@ -94,7 +94,7 @@ const hashString = (
   /**
    * Finishes hashing.
    *
-   * @param bytes Byte array
+   * @param bytes - Byte array
    * @returns Resulting hash
    */
   const finish = (bytes: number[]): string =>
@@ -116,8 +116,8 @@ const hashString = (
 /**
  * Synchronously generates a hash for the given string.
  *
- * @param contentString String to hash
- * @param salt Salt length to generate or salt to use, default to 10
+ * @param contentString - String to hash
+ * @param salt - Salt length to generate or salt to use, default to 10
  * @returns Resulting hash
  */
 export const hashSync = (
@@ -129,9 +129,10 @@ export const hashSync = (
 /**
  * Asynchronously generates a hash for the given string.
  *
- * @param contentString String to hash
- * @param salt Salt length to generate or salt to use
- * @param progressCallback Callback successively called with the percentage of rounds completed (0.0
+ * @param contentString - String to hash
+ * @param salt - Salt length to generate or salt to use
+ * @param progressCallback - Callback successively called with the percentage of rounds completed
+ *   (0.0
  *
  *   - 1.0), maximally once per `MAX_EXECUTION_TIME = 100` ms.
  *

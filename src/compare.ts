@@ -6,8 +6,8 @@ import { getIllegalArgumentsTypeError } from "./utils.js";
 /**
  * Synchronously tests a string against a hash.
  *
- * @param content String to compare
- * @param hash Hash to test against
+ * @param content - String to compare
+ * @param hash - Hash to test against
  * @returns `true` if the string matches the hash, `false` otherwise
  */
 export const compareSync = (content: string, hash: string): boolean => {
@@ -22,9 +22,10 @@ export const compareSync = (content: string, hash: string): boolean => {
 /**
  * Asynchronously compares the given data against the given hash.
  *
- * @param content Data to compare
- * @param hash Data to be compared to
- * @param progressCallback Callback successively called with the percentage of rounds completed (0.0
+ * @param content - Data to compare
+ * @param hash - Data to be compared to
+ * @param progressCallback - Callback successively called with the percentage of rounds completed
+ *   (0.0
  *
  *   - 1.0), maximally once per `MAX_EXECUTION_TIME = 100` ms.
  *
