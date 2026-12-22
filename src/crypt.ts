@@ -287,6 +287,8 @@ export const crypt = (
         });
       });
     }
+
+    return void 0;
   };
 
   if (!sync) return next() as Promise<number[]>;
