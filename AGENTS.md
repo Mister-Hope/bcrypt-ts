@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 This file provides AI coding assistants (GitHub Copilot, Claude Code, etc.) with a project overview, architecture notes, development conventions, and known issues for this repository (bcrypt-ts), so that relevant context is established before modifying code.
 
