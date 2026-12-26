@@ -58,7 +58,7 @@
   "devDependencies": {
     "@codecov/rollup-plugin": "2.0.1",
     "@mr-hope/tsconfig": "0.0.4",
-    "@mr-hope/verify-commit-message": "0.1.1",
+    "@mr-hope/verify-commit-message": "0.1.2",
     "@types/node": "22.20.8",
     "@vitest/coverage-istanbul": "5.1.2",
     "conventional-changelog": "8.1.3",
