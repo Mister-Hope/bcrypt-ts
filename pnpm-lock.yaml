@@ -194,8 +194,8 @@ importers:
         specifier: 0.0.4
         version: 0.0.4(typescript@7.1.2)
       '@mr-hope/verify-commit-message':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
       '@types/node':
         specifier: 22.20.8
         version: 22.20.8
@@ -340,8 +340,8 @@ packages:
     peerDependencies:
       typescript: '>=5.4.0'
 
-  '@mr-hope/verify-commit-message@0.1.1':
-    resolution: {integrity: sha512-LQz2ju5I+pqMiXGl8lgApxQ/myWLte0+g8nAP81Ror5wQ1PfZ7wZaBrtV2dRABfnfsJwPvAwMBFl1zC5cQQ+ng==}
+  '@mr-hope/verify-commit-message@0.1.2':
+    resolution: {integrity: sha512-0efUv9NPk6pfUcznCdPbheweVhYSvlLxPT2cO64dJo3ZTgs7dthGo4lRX2W0SXdQRuK6CHTiaiKpMdU7+xfDNg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1889,7 +1889,7 @@ snapshots:
     dependencies:
       typescript: 7.1.2
 
-  '@mr-hope/verify-commit-message@0.1.1':
+  '@mr-hope/verify-commit-message@0.1.2':
     dependencies:
       picocolors: 1.1.1
 
