@@ -69,7 +69,7 @@
     "oxc-config-hope": "0.3.16",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "oxlint-tsgolint": "7.0.2009",
+    "oxlint-tsgolint": "7.1.2000",
     "rimraf": "6.1.6",
     "tsdown": "0.23.11",
     "typescript": "7.1.2",
